@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const body = document.body
+        const p = document.createElement("p");
+        p.textContent = "Siapa nama anda?";
+        body.append(p)
+
+        let input = document.createElement("input");
+        input.setAttribute("type", "text")
+        input.setAttribute('placeholder', 'Masukkan nama anda');
+        input.setAttribute('name', 'username');
+        body.appendChild(input);
+        body.append(input)
+
+        const umur = document.createElement("p");
+        umur.textContent = "Berapa umur anda?";
+        body.append(umur)
+
+        let inputUmur = document.createElement("input");
+        inputUmur.setAttribute("type", "text")
+        inputUmur.setAttribute('placeholder', 'Masukkan umur anda');
+        inputUmur.setAttribute('name', 'username');
+        body.appendChild(inputUmur);
+        body.append(inputUmur)
+
+        const wGender = document.createElement("p");
+        wGender.textContent = "Apa jenis kelamin anda?";
+        body.append(wGender)
+
+        let genderL = document.createElement("input");
+        genderL.setAttribute("type", "radio");
+        genderL.setAttribute("id" ,"text");
+        body.append(genderL);
+        let labelLaki = document.createElement("label");
+        labelLaki.textContent = "Laki-laki";
+        body.append(labelLaki)
+
+        let genderW = document.createElement("input");
+        genderW.setAttribute("type", "radio");
+        genderW.setAttribute("id" ,"text");
+        body.append(genderW);
+        let labelPr = document.createElement("label");
+        labelPr.textContent = "Perempuan";
+        body.append(labelPr)
+
+        const perokok = document.createElement("p");
+        perokok.textContent = "Apakah anda perokok?";
+        body.append(perokok)
+        let yPerokok = document.createElement("input");
+        yPerokok.setAttribute("type", "radio");
+        yPerokok.setAttribute("id" ,"text");
+        body.append(yPerokok);
+        let labelYa = document.createElement("label");
+        labelYa.textContent = "Ya";
+        body.append(labelYa)
+        let tPerokok = document.createElement("input");
+        tPerokok.setAttribute("type", "radio");
+        tPerokok.setAttribute("id" ,"text");
+        body.append(tPerokok);
+        let labelTidak = document.createElement("label");
+        labelTidak.textContent = "Tidak";
+        body.append(labelTidak)
+
+        const jikaPerokok = document.createElement("p");
+        jikaPerokok.textContent = "Jika anda perokok, rokok apa yang anda pernah coba?";
+        body.append(jikaPerokok)
+
+        let ggfilter = document.createElement("input");
+        ggfilter.setAttribute("type", "checkbox");
+        ggfilter.setAttribute("id" ,"text");
+        body.append(ggfilter);
+        let labelgg = document.createElement("label");
+        labelgg.textContent = "Gudang Garam Filter";
+        body.append(labelgg)
+
+        let lucky = document.createElement("input");
+        lucky.setAttribute("type", "checkbox");
+        lucky.setAttribute("id" ,"text");
+        body.append(lucky);
+        let labellucky = document.createElement("label");
+        labellucky.textContent = "Lucky Strike";
+        body.append(labellucky)
+
+        let marl = document.createElement("input");
+        marl.setAttribute("type", "checkbox");
+        marl.setAttribute("id" ,"text");
+        body.append(marl);
+        let labelmarl = document.createElement("label");
+        labelmarl.textContent = "Marlboro";
+        body.append(labelmarl)
+
+        let esse = document.createElement("input");
+        esse.setAttribute("type", "checkbox");
+        esse.setAttribute("id" ,"text");
+        body.append(esse);
+        let labelesse = document.createElement("label");
+        labelesse.textContent = "Esse";
+        body.append(labelesse)
+
+        let div = document.createElement("div")
+        
+        let submit = document.createElement("input");
+        submit.setAttribute("type", "button");
+        body.append(submit);
+    </script>
+</body>
+
+</html>
